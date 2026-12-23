@@ -1,2 +1,2 @@
 # .github
-repo for github md file ig
+doesnt really have any code here, just a thing for github to show on our org profile
